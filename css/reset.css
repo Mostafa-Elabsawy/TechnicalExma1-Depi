@@ -1,0 +1,40 @@
+  *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+  .container {
+    width: 90%;       
+    max-width: 1200px; 
+    margin: 0 auto;    
+    padding: 20px;     
+    box-sizing: border-box;
+    /* background-color: #f0f0f0; */
+  }
+  body
+  {
+    font-family: monospace;
+    padding-top: 3rem ;
+    padding-bottom: 1rem;
+  }
+
+  @media (max-width: 600px) {
+    .container {
+      width: 95%;
+      padding: 10px;
+    }
+  }
+
+  @media (min-width: 601px) and (max-width: 900px) {
+    .container {
+      width: 90%;
+      padding: 15px;
+    }
+  }
+
+  @media (min-width: 901px) and (max-width: 1200px) {
+    .container {
+      width: 85%;
+      padding: 20px;
+    }
+}
